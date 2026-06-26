@@ -1,0 +1,22 @@
+export const randomNeuroTips = [
+  "Regla de los 2 minutos: si la tarea toma menos de dos minutos, hazlo ahora mismo sin dudar.",
+  "Si te abruma empezar algo grande, haz únicamente el uno por ciento de la tarea.",
+  "El desorden visual genera ruido en tu corteza prefrontal. Despeja solo el centro de tu mesa.",
+  "Cambia de postura cada cuarenta y cinco minutos para resetear tus niveles de dopamina.",
+  "No busques la perfección absoluta, busca el 'suficientemente bueno para continuar'.",
+  "Usa temporizadores visuales o alarmas de voz para que el paso del tiempo sea tangible.",
+  "Deja la ropa y mochila de mañana listas hoy por la noche antes de dormir.",
+  "Si pierdes las llaves siempre, destina un único 'cuenco sagrado' junto a la puerta de entrada.",
+  "Body doubling mental: imagina o llama a un amigo para que te haga compañía en silencio.",
+  "Beber un vaso de agua fría despierta de inmediato tu sistema nervioso frontal.",
+  "Divide las obligaciones gigantes en micropasos tan ridículamente pequeños que te den risa.",
+  "Escribe absolutamente todo. Tu cerebro está diseñado para tener ideas brillantes, no para archivarlas.",
+  "Usa ruido blanco, sonido de lluvia o música lo-fi constante para entrar en estado de hiperfoco.",
+  "Recuerda: la motivación llega DESPUÉS de dar el primer paso, casi nunca antes.",
+  "Premia tus transiciones difíciles de tarea escuchando tres minutos de tu canción favorita.",
+  "Revisa tus finanzas o correos difíciles los martes por la mañana, nunca un domingo por la noche.",
+  "Cuando sientas parálisis por procrastinación pregúntate: ¿de qué emoción incómodo estoy escapando?",
+  "Coloca las frutas y alimentos sanos a la altura exacta de tus ojos en la nevera.",
+  "Haz 'sprints' de limpieza explosivos de exactamente siete minutos con música energética.",
+  "Perdónate por lo que no lograste ayer. El día de hoy es un lienzo completamente limpio."
+];

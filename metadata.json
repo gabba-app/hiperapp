@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Rutinas e Hiperfoco",
+  "description": "Plataforma neurodivergente para administrar el hiperfoco, vencer la procrastinación, equilibrar rutinas y obligaciones, con alertas y comandos de voz offline y coach de inteligencia artificial.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
